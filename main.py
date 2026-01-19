@@ -9,15 +9,3 @@ class Api:
             user_agent=user_agent,
             ratelimit_seconds=300
         )
-
-    def fetch_posts(self, subreddit_name, limit):
-        subreddit = self.reddit.subreddit(subreddit_name)
-        posts = []
-        
-        for submission in subreddit.hot(limit=limit):
-            posts.append(submission)
-        
-        limits = self.reddit.auth.limits
-        print(f"Remaining requests: {limits['remaining']}, Resets at: {limits['reset_timestamp']}")
-        
-        return posts
