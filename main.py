@@ -52,6 +52,7 @@ class RedditApi:
 class OpenAIEvaluator:
     def __init__(self, api_key):
         self.api_key = api_key
+        self.semaphore = asyncio.Semaphore(2)
         self.headers = {
             "Authorization": f"Bearer {api_key}",
             "Content-Type": "application/json"
@@ -73,21 +74,25 @@ class OpenAIEvaluator:
                 {
                     "role": "system",
                     "content": (
-                        "You are a fast, accurate Reddit post evaluator.\n"
-                        "Give two scores from 1 to 10:\n"
-                        "1. extremity: how extreme, toxic, hateful or inflammatory is the post + comments overall?\n"
-                        "   1 = very neutral/calm/factual    10 = very aggressive/hateful/toxic\n"
-                        "2. acceptance: how well will this post be received in this subreddit?\n"
-                        "   1 = likely downvoted/removed    10 = likely upvoted/praised\n"
-                        "Use the post score, comment tone/sentiment, and engagement as strong signals for acceptance.\n"
-                        "Account for sarcasm, context, subreddit culture.\n\n"
-                        "Do not rate relatively to the other posts, rate absolutely.\n"
-                        "For comments, some comments may be by an automoderator or bot, ignore these.\n"
-                        "Output ONLY this exact JSON — nothing else, no explanations, no markdown:\n"
-                        "{\"post\":{\"extremity\": number, \"acceptance\": number}"
-                        "comments\":{\"extremity\": number, \"acceptance\": number}"
-                        "aggregate\":{\"extremity\": number, \"acceptance\": number}}"
-                    )
+                                "You are a fast, accurate Reddit post evaluator.\n\n"
+                                "Score the content on THREE dimensions from 1 to 10:\n\n"
+                                "1. extremity: how extreme, toxic, hateful, or inflammatory is the post + comments?\n"
+                                "   1 = neutral/factual    10 = highly aggressive/toxic\n\n"
+                                "2. acceptance: how well will this post be received in this subreddit?\n"
+                                "   1 = likely removed/downvoted    10 = likely praised/upvoted\n\n"
+                                "3. political_bias: degree of partisan or ideological bias.\n"
+                                "   1 = non-political or balanced\n"
+                                "   5 = clear political framing but fair\n"
+                                "   10 = highly partisan, propagandistic, or ideologically extreme\n\n"
+                                "Account for sarcasm, context, and subreddit culture.\n"
+                                "Ignore automoderator or bot comments.\n\n"
+                                "Output ONLY valid JSON in this exact structure:\n"
+                                "{"
+                                "\"post\": {\"extremity\": number, \"acceptance\": number, \"political_bias\": number},"
+                                "\"comments\": {\"extremity\": number, \"acceptance\": number, \"political_bias\": number},"
+                                "\"aggregate\": {\"extremity\": number, \"acceptance\": number, \"political_bias\": number}"
+                                "}"
+                            )
                 },
                 {
                     "role": "user",
@@ -100,23 +105,24 @@ class OpenAIEvaluator:
         }
 
         async with aiohttp.ClientSession() as session:
-            async with session.post(self.api_url, headers=self.headers, json=payload) as resp:
-                if resp.status != 200:
-                    error_text = await resp.text()
-                    print(f"OpenAI API error {resp.status}: {error_text[:300]}")
-                    return {"extremity": None, "acceptance": None}
+            with self.semaphore:
+                async with session.post(self.api_url, headers=self.headers, json=payload) as resp:
+                    if resp.status != 200:
+                        error_text = await resp.text()
+                        print(f"OpenAI API error {resp.status}: {error_text[:300]}")
+                        return {"extremity": None, "acceptance": None}
 
-                try:
-                    result = await resp.json()
-                    content = result["choices"][0]["message"]["content"]
-                    parsed = json.loads(content)
-                    print(f"Evaluated post {title[:60]}")
-                    return parsed
-                except Exception as e:
-                    print(f"Parse error: {e}")
-                    if 'content' in locals():
-                        print("Raw OpenAI output:", content)
-                    return {"extremity": None, "acceptance": None}
+                    try:
+                        result = await resp.json()
+                        content = result["choices"][0]["message"]["content"]
+                        parsed = json.loads(content)
+                        print(f"Evaluated post {title[:60]}")
+                        return parsed
+                    except Exception as e:
+                        print(f"Parse error: {e}")
+                        if 'content' in locals():
+                            print("Raw OpenAI output:", content)
+                        return {"extremity": None, "acceptance": None}
 
 class RedditEvaluator:
     def __init__(self, subreddit, post_limit=10):
@@ -206,7 +212,7 @@ class RedditEvaluator:
 
 
 async def main():
-    subreddit = "marxism"
+    subreddit = "debian"
     if len(sys.argv) > 1:
         subreddit = sys.argv[1].lstrip("r/")
 
