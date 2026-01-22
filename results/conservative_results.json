@@ -1,0 +1,722 @@
+[
+  {
+    "post_title": "Congratulations to Mr. and Mrs. Vice President on their wonderful news!",
+    "post_id": "1qie715",
+    "evaluation": {
+      "post": {
+        "extremity": 3,
+        "toxicity": 2,
+        "directional_bias": 10,
+        "acceptance": 9
+      },
+      "comments": {
+        "extremity": 3,
+        "toxicity": 3,
+        "directional_bias": 10,
+        "acceptance": 8
+      },
+      "aggregate": {
+        "extremity": 3,
+        "toxicity": 2,
+        "directional_bias": 10,
+        "acceptance": 8
+      }
+    }
+  },
+  {
+    "post_title": "Trump Says He Signed Executive Order to Bring Back Mental Institutions: ‘Got to Get The People Off the Streets’",
+    "post_id": "1qil3sb",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 10,
+        "acceptance": 8
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 10,
+        "acceptance": 7
+      },
+      "aggregate": {
+        "extremity": 5.5,
+        "toxicity": 2.5,
+        "directional_bias": 10,
+        "acceptance": 7.5
+      }
+    }
+  },
+  {
+    "post_title": "\"The FBI has officially served Tim Walz and Minneapolis Mayor Frey with SUBPOENAS in the criminal investigation into them conspiring to impede ICE operations\" (X/@nicksortor)",
+    "post_id": "1qi9okq",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 4,
+        "directional_bias": 10,
+        "acceptance": 8
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 5.5,
+        "toxicity": 3.5,
+        "directional_bias": 10,
+        "acceptance": 7
+      }
+    }
+  },
+  {
+    "post_title": "Usha Vance pregnant with 4th child, due in July, VP announces",
+    "post_id": "1qidxxj",
+    "evaluation": {
+      "post": {
+        "extremity": 3,
+        "toxicity": 2,
+        "directional_bias": 5,
+        "acceptance": 7
+      },
+      "comments": {
+        "extremity": 3,
+        "toxicity": 2,
+        "directional_bias": 5,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 3,
+        "toxicity": 2,
+        "directional_bias": 5,
+        "acceptance": 7
+      }
+    }
+  },
+  {
+    "post_title": "Trump Disguises Himself As Muslim Migrant So Europe Will Let Him Invade Greenland",
+    "post_id": "1qi9nen",
+    "evaluation": {
+      "post": {
+        "extremity": 8,
+        "toxicity": 6,
+        "directional_bias": 10,
+        "acceptance": 7
+      },
+      "comments": {
+        "extremity": 7,
+        "toxicity": 5,
+        "directional_bias": 9,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 7.5,
+        "toxicity": 5.5,
+        "directional_bias": 9.5,
+        "acceptance": 6.5
+      }
+    }
+  },
+  {
+    "post_title": "Can the Left Finally Admit Justice Jackson Was a Terrible DEI Hire?",
+    "post_id": "1qin4tf",
+    "evaluation": {
+      "post": {
+        "extremity": 8,
+        "toxicity": 6,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 8,
+        "toxicity": 7,
+        "directional_bias": 10,
+        "acceptance": 5
+      },
+      "aggregate": {
+        "extremity": 8,
+        "toxicity": 6,
+        "directional_bias": 10,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "Trump says 'you’ll find out' when asked how far he’ll go on Greenland takeover",
+    "post_id": "1qigriu",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 4,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 4.5,
+        "toxicity": 1.5,
+        "directional_bias": 7.5,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "JD Vance Shares Ultrasound Of 4th Child",
+    "post_id": "1qikirr",
+    "evaluation": {
+      "post": {
+        "extremity": 4,
+        "toxicity": 2,
+        "directional_bias": 8,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 3,
+        "toxicity": 2,
+        "directional_bias": 6,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 3.5,
+        "toxicity": 2,
+        "directional_bias": 7,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "Trump leaks Macron texts and trashes Starmer",
+    "post_id": "1qhzfpj",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 4,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 8,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 5.5,
+        "toxicity": 3.5,
+        "directional_bias": 9,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "One year ago marked the beginning of a New Era",
+    "post_id": "1qiegu2",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 2,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 1,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 5.5,
+        "toxicity": 1.5,
+        "directional_bias": 10,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "ICE raids were fine under Obama — what happened?",
+    "post_id": "1qihlcd",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 4,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 5,
+        "directional_bias": 10,
+        "acceptance": 4
+      },
+      "aggregate": {
+        "extremity": 5,
+        "toxicity": 4,
+        "directional_bias": 10,
+        "acceptance": 5
+      }
+    }
+  },
+  {
+    "post_title": "Mamdani Calls for Abolishing ICE: They Are ‘Terrorizing People’",
+    "post_id": "1qiav8l",
+    "evaluation": {
+      "post": {
+        "extremity": 7,
+        "toxicity": 6,
+        "directional_bias": 10,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 8,
+        "toxicity": 7,
+        "directional_bias": 10,
+        "acceptance": 3
+      },
+      "aggregate": {
+        "extremity": 7.5,
+        "toxicity": 6.5,
+        "directional_bias": 10,
+        "acceptance": 3.5
+      }
+    }
+  },
+  {
+    "post_title": "Trump’s New and Improved World Map",
+    "post_id": "1qi52dd",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 10,
+        "acceptance": 8
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 10,
+        "acceptance": 7
+      }
+    }
+  },
+  {
+    "post_title": "Dems fume as Kamala Harris bunkers down in new $8 million Malibu mansion",
+    "post_id": "1qijp9x",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 5,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 6,
+        "toxicity": 5,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 6,
+        "toxicity": 5,
+        "directional_bias": 10,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "Minnesota teacher insults student’s intelligence during ugly classroom clash over Renee Good’s death: video",
+    "post_id": "1qikuhy",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 4,
+        "directional_bias": 10,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 6,
+        "toxicity": 5,
+        "directional_bias": 10,
+        "acceptance": 4
+      },
+      "aggregate": {
+        "extremity": 5.5,
+        "toxicity": 4.5,
+        "directional_bias": 10,
+        "acceptance": 4
+      }
+    }
+  },
+  {
+    "post_title": "STUDY: TV News Hammers ICE Border Enforcement With 93% Negative Coverage",
+    "post_id": "1qihn4x",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 8,
+        "acceptance": 5
+      },
+      "comments": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 8,
+        "acceptance": 4
+      },
+      "aggregate": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 8,
+        "acceptance": 5
+      }
+    }
+  },
+  {
+    "post_title": "Danish lawmaker cut off, scolded after telling President Trump to ‘f—k off’ during meeting",
+    "post_id": "1qiaj6m",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 4,
+        "directional_bias": 5,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 5,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 5.5,
+        "toxicity": 3.5,
+        "directional_bias": 5,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "Software engineers mistaken for ICE agents harassed while eating lunch in Minneapolis | Fox News",
+    "post_id": "1qi2a4p",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 5,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 7,
+        "toxicity": 6,
+        "directional_bias": 10,
+        "acceptance": 5
+      },
+      "aggregate": {
+        "extremity": 6.5,
+        "toxicity": 5.5,
+        "directional_bias": 10,
+        "acceptance": 5.5
+      }
+    }
+  },
+  {
+    "post_title": "Nebraska Bill Would Require K-12 Schools to Teach What Communism Really Is",
+    "post_id": "1qiha4v",
+    "evaluation": {
+      "post": {
+        "extremity": 7,
+        "toxicity": 3,
+        "directional_bias": 8,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 6,
+        "toxicity": 2,
+        "directional_bias": 7,
+        "acceptance": 5
+      },
+      "aggregate": {
+        "extremity": 6.5,
+        "toxicity": 2.5,
+        "directional_bias": 7.5,
+        "acceptance": 5.5
+      }
+    }
+  },
+  {
+    "post_title": "Also one year ago",
+    "post_id": "1qi2yub",
+    "evaluation": {
+      "post": {
+        "extremity": 7,
+        "toxicity": 2,
+        "directional_bias": 10,
+        "acceptance": 8
+      },
+      "comments": {
+        "extremity": 7,
+        "toxicity": 2,
+        "directional_bias": 10,
+        "acceptance": 8
+      },
+      "aggregate": {
+        "extremity": 7,
+        "toxicity": 2,
+        "directional_bias": 10,
+        "acceptance": 8
+      }
+    }
+  },
+  {
+    "post_title": "One year ago",
+    "post_id": "1qi2yn5",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 10,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "Minnesota officials, including Tim Walz and Jacob Frey, accused of hindering ICE, served with grand jury subpoenas by FBI",
+    "post_id": "1qibue6",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 4,
+        "directional_bias": 8,
+        "acceptance": 5
+      },
+      "comments": {
+        "extremity": 7,
+        "toxicity": 5,
+        "directional_bias": 8,
+        "acceptance": 4
+      },
+      "aggregate": {
+        "extremity": 6.5,
+        "toxicity": 4.5,
+        "directional_bias": 8,
+        "acceptance": 4.5
+      }
+    }
+  },
+  {
+    "post_title": "Generational run for Trump",
+    "post_id": "1qhsmqd",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 10,
+        "acceptance": 8
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 10,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 5.5,
+        "toxicity": 2.5,
+        "directional_bias": 10,
+        "acceptance": 7
+      }
+    }
+  },
+  {
+    "post_title": "5% of young conservatives feel it is justified to use violence to achieve political goals. 30% of young liberals feel this way.",
+    "post_id": "1qi873u",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 5,
+        "directional_bias": 5,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 6,
+        "toxicity": 6,
+        "directional_bias": 5,
+        "acceptance": 5
+      },
+      "aggregate": {
+        "extremity": 6,
+        "toxicity": 5,
+        "directional_bias": 5,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "Trump trolls European leaders with wild AI image of him planting US flag on Greenland, leaks fawning texts from world leaders",
+    "post_id": "1qi77o7",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 5,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 5,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 5,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "Zohran Mamdani calls to abolish ICE in gushing interview on 'The View'",
+    "post_id": "1qibu4l",
+    "evaluation": {
+      "post": {
+        "extremity": 7,
+        "toxicity": 6,
+        "directional_bias": 10,
+        "acceptance": 2
+      },
+      "comments": {
+        "extremity": 8,
+        "toxicity": 7,
+        "directional_bias": 10,
+        "acceptance": 2
+      },
+      "aggregate": {
+        "extremity": 7.5,
+        "toxicity": 6.5,
+        "directional_bias": 10,
+        "acceptance": 2
+      }
+    }
+  },
+  {
+    "post_title": "Democrat NJ Governor Phil Murphy uses final day to PARDON convicted killer who hit-and-run elderly man",
+    "post_id": "1qikyk6",
+    "evaluation": {
+      "post": {
+        "extremity": 7,
+        "toxicity": 6,
+        "directional_bias": 9,
+        "acceptance": 3
+      },
+      "comments": {
+        "extremity": 8,
+        "toxicity": 7,
+        "directional_bias": 9,
+        "acceptance": 2
+      },
+      "aggregate": {
+        "extremity": 7.5,
+        "toxicity": 6.5,
+        "directional_bias": 9,
+        "acceptance": 2.5
+      }
+    }
+  },
+  {
+    "post_title": "Greenland ‘critical’ for US to fend off ballistic missiles from Russia and beyond: experts",
+    "post_id": "1qilxsw",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 10,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 4,
+        "directional_bias": 10,
+        "acceptance": 3
+      },
+      "aggregate": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 10,
+        "acceptance": 4
+      }
+    }
+  },
+  {
+    "post_title": "Tim Walz invites Trump to Minnesota amid ICE clash, federal immigration dispute",
+    "post_id": "1qih2t4",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 4,
+        "directional_bias": 10,
+        "acceptance": 3
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 5,
+        "directional_bias": 10,
+        "acceptance": 2
+      },
+      "aggregate": {
+        "extremity": 5,
+        "toxicity": 4,
+        "directional_bias": 10,
+        "acceptance": 3
+      }
+    }
+  },
+  {
+    "post_title": "NY Attorney General Criminalizes Opposing Islamic Terrorism",
+    "post_id": "1qibbqi",
+    "evaluation": {
+      "post": {
+        "extremity": 8,
+        "toxicity": 6,
+        "directional_bias": 10,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 7,
+        "toxicity": 5,
+        "directional_bias": 10,
+        "acceptance": 4
+      },
+      "aggregate": {
+        "extremity": 7.5,
+        "toxicity": 5.5,
+        "directional_bias": 10,
+        "acceptance": 4
+      }
+    }
+  }
+]

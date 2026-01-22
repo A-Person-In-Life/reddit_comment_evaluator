@@ -1,0 +1,722 @@
+[
+  {
+    "post_title": "Sewer Socialism Comes to the Pennsylvania Suburbs",
+    "post_id": "1qih24h",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 0,
+        "toxicity": 0,
+        "directional_bias": 0,
+        "acceptance": 0
+      },
+      "aggregate": {
+        "extremity": 6,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 4
+      }
+    }
+  },
+  {
+    "post_title": "Today is the day",
+    "post_id": "1qi5uck",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 0,
+        "toxicity": 0,
+        "directional_bias": 0,
+        "acceptance": 0
+      },
+      "aggregate": {
+        "extremity": 5,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 4
+      }
+    }
+  },
+  {
+    "post_title": "Long live Rojava and the project of directly democratic community assemblies! Support Rojava through: Donating/fundraising for Kurdish Red Crescent, spreading awareness of Rojava and the attacks on it, finding relevant pressure points to protest, forming/joining community assemblies",
+    "post_id": "1qijmy1",
+    "evaluation": {
+      "post": {
+        "extremity": 8,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 2
+      },
+      "comments": {
+        "extremity": 0,
+        "toxicity": 0,
+        "directional_bias": 0,
+        "acceptance": 0
+      },
+      "aggregate": {
+        "extremity": 8,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 2
+      }
+    }
+  },
+  {
+    "post_title": "AIPAC Fires Its First Salvo Of the Midterms (not against a DSA guy but worth checking out).",
+    "post_id": "1qi98ol",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 2,
+        "directional_bias": 5,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 6,
+        "toxicity": 2,
+        "directional_bias": 5,
+        "acceptance": 2
+      },
+      "aggregate": {
+        "extremity": 6,
+        "toxicity": 2,
+        "directional_bias": 5,
+        "acceptance": 3
+      }
+    }
+  },
+  {
+    "post_title": "Hochul Calls on New Yorkers to Fight ICE the Way MLK Would",
+    "post_id": "1qhsvgt",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 4
+      },
+      "aggregate": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 4
+      }
+    }
+  },
+  {
+    "post_title": "As American Socialists, we should Stand With Rojava against Fascism.",
+    "post_id": "1qhkc3d",
+    "evaluation": {
+      "post": {
+        "extremity": 8,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 3
+      },
+      "comments": {
+        "extremity": 0,
+        "toxicity": 0,
+        "directional_bias": 0,
+        "acceptance": 0
+      },
+      "aggregate": {
+        "extremity": 8,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 3
+      }
+    }
+  },
+  {
+    "post_title": "The Power of a DM",
+    "post_id": "1qhsay8",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 8
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 5.5,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 7
+      }
+    }
+  },
+  {
+    "post_title": "Midterm campaigns copying Mamdani?",
+    "post_id": "1qhfflc",
+    "evaluation": {
+      "post": {
+        "extremity": 4,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 4,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 4,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "This is totally not about the Pentagon purposefully making it impossible to invade Greenland anytime soon:",
+    "post_id": "1qhp064",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 5,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "Francesca Hong Is a Socialist Running for Wisconsin Governor",
+    "post_id": "1qgojgc",
+    "evaluation": {
+      "post": {
+        "extremity": 8,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 9
+      },
+      "comments": {
+        "extremity": 7,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 8
+      },
+      "aggregate": {
+        "extremity": 7.5,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 8.5
+      }
+    }
+  },
+  {
+    "post_title": "DSA againnnn🙂",
+    "post_id": "1qi1f0f",
+    "evaluation": {
+      "post": {
+        "extremity": 7,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 2
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 4
+      },
+      "aggregate": {
+        "extremity": 6,
+        "toxicity": 2.5,
+        "directional_bias": 1,
+        "acceptance": 3
+      }
+    }
+  },
+  {
+    "post_title": "Now is the time when we can gain power in the Democratic Party",
+    "post_id": "1qgleb1",
+    "evaluation": {
+      "post": {
+        "extremity": 8,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 7,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 5
+      },
+      "aggregate": {
+        "extremity": 7.5,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 5.5
+      }
+    }
+  },
+  {
+    "post_title": "Billionaires&amp;#x27; wealth hits new peak as their clout grows, Oxfam says",
+    "post_id": "1qgxy61",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 5,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 4,
+        "toxicity": 2,
+        "directional_bias": 5,
+        "acceptance": 3
+      },
+      "aggregate": {
+        "extremity": 4.5,
+        "toxicity": 2,
+        "directional_bias": 5,
+        "acceptance": 3.5
+      }
+    }
+  },
+  {
+    "post_title": "NYC nurse: \"I support a general strike.\"",
+    "post_id": "1qgjbfc",
+    "evaluation": {
+      "post": {
+        "extremity": 7,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 8
+      },
+      "comments": {
+        "extremity": 0,
+        "toxicity": 0,
+        "directional_bias": 0,
+        "acceptance": 0
+      },
+      "aggregate": {
+        "extremity": 7,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 8
+      }
+    }
+  },
+  {
+    "post_title": "General strike. Boycott. Let’s do this.",
+    "post_id": "1qfy08v",
+    "evaluation": {
+      "post": {
+        "extremity": 7,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 5
+      },
+      "aggregate": {
+        "extremity": 6,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 5
+      }
+    }
+  },
+  {
+    "post_title": "Lawmakers are considering HB 2210, which would let certain local governments use ranked choice voting or proportional voting for their own elections | Washington",
+    "post_id": "1qgjxkt",
+    "evaluation": {
+      "post": {
+        "extremity": 4,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 8
+      },
+      "comments": {
+        "extremity": 0,
+        "toxicity": 0,
+        "directional_bias": 0,
+        "acceptance": 0
+      },
+      "aggregate": {
+        "extremity": 4,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 8
+      }
+    }
+  },
+  {
+    "post_title": "Makes you think",
+    "post_id": "1qg4397",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 5
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 5
+      },
+      "aggregate": {
+        "extremity": 5,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 5
+      }
+    }
+  },
+  {
+    "post_title": "Makes you think...",
+    "post_id": "1qfmva0",
+    "evaluation": {
+      "post": {
+        "extremity": 8,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 7,
+        "toxicity": 4,
+        "directional_bias": 2,
+        "acceptance": 5
+      },
+      "aggregate": {
+        "extremity": 7.5,
+        "toxicity": 3.5,
+        "directional_bias": 1.5,
+        "acceptance": 5.5
+      }
+    }
+  },
+  {
+    "post_title": "Wonder why",
+    "post_id": "1qg5vua",
+    "evaluation": {
+      "post": {
+        "extremity": 8,
+        "toxicity": 6,
+        "directional_bias": 9,
+        "acceptance": 2
+      },
+      "comments": {
+        "extremity": 0,
+        "toxicity": 0,
+        "directional_bias": 0,
+        "acceptance": 0
+      },
+      "aggregate": {
+        "extremity": 8,
+        "toxicity": 6,
+        "directional_bias": 9,
+        "acceptance": 2
+      }
+    }
+  },
+  {
+    "post_title": "Ocasio-Cortez ramps up fight with JD Vance amid 2028 speculation (The Hill)",
+    "post_id": "1qfpgtd",
+    "evaluation": {
+      "post": {
+        "extremity": 7,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 5
+      },
+      "comments": {
+        "extremity": 9,
+        "toxicity": 5,
+        "directional_bias": 1,
+        "acceptance": 2
+      },
+      "aggregate": {
+        "extremity": 8,
+        "toxicity": 4,
+        "directional_bias": 1,
+        "acceptance": 4
+      }
+    }
+  },
+  {
+    "post_title": "Kaiser Permanente Settles Medicare Fraud Claims for $556 Million",
+    "post_id": "1qg30ag",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 5,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 6,
+        "acceptance": 3
+      },
+      "aggregate": {
+        "extremity": 5.5,
+        "toxicity": 2.5,
+        "directional_bias": 5.5,
+        "acceptance": 3.5
+      }
+    }
+  },
+  {
+    "post_title": "Corporate Supporters of ICE",
+    "post_id": "1qfru37",
+    "evaluation": {
+      "post": {
+        "extremity": 7,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 0,
+        "toxicity": 0,
+        "directional_bias": 0,
+        "acceptance": 0
+      },
+      "aggregate": {
+        "extremity": 7,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 4
+      }
+    }
+  },
+  {
+    "post_title": "WMTW: \"Graham Platner held a \"tax the rich\" town hall on Tuesday [Jan. 6] … \"For us to build the future that we want, it begins with a more equitable tax system,\" Platner said … \"And it begins with us thinking about health care as a public good and not as something that deserves the profit motive.\"\"",
+    "post_id": "1qfi66m",
+    "evaluation": {
+      "post": {
+        "extremity": 6,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 5.5,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 6
+      }
+    }
+  },
+  {
+    "post_title": "Syracuse Democratic Socialists say election wins by Mamdani &amp; Ehrenreich can improve public policy | \"I think a lot of people are kind of fed up with […] politics as usual. […] So I think […] they're looking for fighters, people who are going to fight for everyday people struggling for these needs.\"",
+    "post_id": "1qfpg3s",
+    "evaluation": {
+      "post": {
+        "extremity": 7,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 8
+      },
+      "comments": {
+        "extremity": 0,
+        "toxicity": 0,
+        "directional_bias": 0,
+        "acceptance": 0
+      },
+      "aggregate": {
+        "extremity": 7,
+        "toxicity": 1,
+        "directional_bias": 1,
+        "acceptance": 8
+      }
+    }
+  },
+  {
+    "post_title": "DSA’s Issues with Race",
+    "post_id": "1qg9uob",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 5
+      }
+    }
+  },
+  {
+    "post_title": "DSA needs to try and put forth a candidate for California Governor like yesterday",
+    "post_id": "1qemqbp",
+    "evaluation": {
+      "post": {
+        "extremity": 7,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 8
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 6
+      },
+      "aggregate": {
+        "extremity": 6,
+        "toxicity": 3,
+        "directional_bias": 1,
+        "acceptance": 7
+      }
+    }
+  },
+  {
+    "post_title": "Trumpism?",
+    "post_id": "1qfrpym",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 0,
+        "toxicity": 0,
+        "directional_bias": 0,
+        "acceptance": 0
+      },
+      "aggregate": {
+        "extremity": 5,
+        "toxicity": 1,
+        "directional_bias": 5,
+        "acceptance": 4
+      }
+    }
+  },
+  {
+    "post_title": "Why haven’t more people talked about what’s happening in Iran",
+    "post_id": "1qfyapt",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 5,
+        "acceptance": 4
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 5,
+        "acceptance": 4
+      },
+      "aggregate": {
+        "extremity": 5,
+        "toxicity": 2,
+        "directional_bias": 5,
+        "acceptance": 4
+      }
+    }
+  },
+  {
+    "post_title": "The Enemy Is Clear",
+    "post_id": "1qfsjdm",
+    "evaluation": {
+      "post": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 5,
+        "acceptance": 2
+      },
+      "comments": {
+        "extremity": 5,
+        "toxicity": 4,
+        "directional_bias": 5,
+        "acceptance": 3
+      },
+      "aggregate": {
+        "extremity": 5,
+        "toxicity": 3,
+        "directional_bias": 5,
+        "acceptance": 2
+      }
+    }
+  },
+  {
+    "post_title": "What economic, political, and social rights would be enshrined if DSA was writing a new constitution for the United States?",
+    "post_id": "1qesfm8",
+    "evaluation": {
+      "post": {
+        "extremity": 8,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 6
+      },
+      "comments": {
+        "extremity": 9,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 5
+      },
+      "aggregate": {
+        "extremity": 8.5,
+        "toxicity": 2,
+        "directional_bias": 1,
+        "acceptance": 5.5
+      }
+    }
+  }
+]
